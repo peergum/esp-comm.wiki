@@ -1,4 +1,5 @@
-![Logo](pictures/esp-comm-logo.png)
+<img alt="esp-comm-logo" src="https://user-images.githubusercontent.com/2577472/205791621-a869b8e3-578b-4a78-996d-b14caae48259.png" width="200" align="right"/>
+
 # esp-comm wiki
 
 ## Classes
