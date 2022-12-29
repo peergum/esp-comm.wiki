@@ -1,30 +1,28 @@
-# Reference
+# Classes (Top layer)
 
-## Classes (Top layer)
-
-### Wifi
+## Wifi
 
 This class is used to handle all Wifi stuff, from connection to disconnection, STA [station] or [AP] accesspoint  mode, SSID scanning, etc...
 
-#### Usage
+### Usage
 
 (TBD)
 
-### WebServer
+## WebServer
 
 ...
 
-### CaptivePortal
+## CaptivePortal
 
 ...
 
-## Classes (Bottom layer)
+# Classes (Bottom layer)
 
-### TCPClient
+## TCPClient
 
 ...
 
-#### Usage
+### Usage
 
 ```
 TCPClient client;
@@ -40,7 +38,7 @@ if (client.connect(ipAddress,80)) {
 }
 ```
 
-### IPAddress
+## IPAddress
 
 ```
 IPAddress ipAddress1(192,168,1,1);
@@ -49,16 +47,16 @@ ipAddress2.fromChar("192.168.2.1");
 printf("%s",ipAddress1.toChar());
 ```
 
-### UDPClient
+## UDPClient
 
-### UPnP
+## UPnP
 
-### WebServer
+## WebServer
 
-### FileServer
+## FileServer
 
-### FirmwareUpdater
+## FirmwareUpdater
 
-### Config
+## Config
 
-### SoftTimer
+## SoftTimer
