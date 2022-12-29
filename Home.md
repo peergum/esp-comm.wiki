@@ -16,20 +16,5 @@ I'm building the component such a way you can use it very simply as a whole, or 
 
 Don't forget: this is a work in progress. I'm doing it on my free time - instead of enjoying TV in the evening... oh, wait, I do that at the same time, LOL. Don't pressure me into new features, fixes or what, unless you sponsor me or donate, obviously.
 
-## Here we go
-
-### How to use this
-
-#### 1. Quick and simple
-
-So, if you need something simple for your project, then use some of the top classes, e.g. "CaptivePortal" (TBD), "WebServer", "Wifi" (through the "wifi" instance), etc...
-
-#### 2. Deep and detailed
-
-If you need to get deeper into details, use the lower classes, "TCPClient", "UDPClient", "IPAddress", "UPnP",...
-
-### Examples
-
-(TBD)
 
 
