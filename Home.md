@@ -1,6 +1,6 @@
-<img alt="esp-comm-logo" src="https://user-images.githubusercontent.com/2577472/205791621-a869b8e3-578b-4a78-996d-b14caae48259.png" width="200" align="right"/>
+# ESP-comm <img alt="esp-comm-logo" src="https://user-images.githubusercontent.com/2577472/205791621-a869b8e3-578b-4a78-996d-b14caae48259.png" width="200" align="right"/>
 
-# Introduction
+## Introduction
 
 _tl;dr_ Maybe check for someone who has used this component and describe it in a YouTube video with a bunch of ads on the way. Sorry I'm not into learning through videos, so I won't do that myself. My motto is RTFM, I'm old school, too bad...
 
